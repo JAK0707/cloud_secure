@@ -1,0 +1,12 @@
+{
+  "SecurityGroups": [
+    {"GroupId": "sg-0a1b2c3d", "GroupName": "web-ssh",
+     "IpPermissions": [
+       {"IpProtocol": "tcp", "FromPort": 22, "ToPort": 22, "IpRanges": [{"CidrIp": "0.0.0.0/0"}]},
+       {"IpProtocol": "tcp", "FromPort": 443, "ToPort": 443, "IpRanges": [{"CidrIp": "0.0.0.0/0"}]}]},
+    {"GroupId": "sg-0f9e8d7c", "GroupName": "open-all",
+     "IpPermissions": [{"IpProtocol": "-1", "IpRanges": [{"CidrIp": "0.0.0.0/0"}]}]},
+    {"GroupId": "sg-0000safe", "GroupName": "internal",
+     "IpPermissions": [{"IpProtocol": "tcp", "FromPort": 22, "ToPort": 22, "IpRanges": [{"CidrIp": "10.0.0.0/8"}]}]}
+  ]
+}

@@ -1,0 +1,13 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m unittest discover tests -v
+      # Demo: scan the examples folder; --fail-on CRITICAL would fail here, so we only print
+      - run: python -m cloudsec examples --min-severity HIGH || true

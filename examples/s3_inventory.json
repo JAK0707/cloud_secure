@@ -1,0 +1,10 @@
+{
+  "Buckets": [
+    {"Name": "company-public-assets",
+     "PublicAccessBlock": {"BlockPublicAcls": false, "IgnorePublicAcls": false, "BlockPublicPolicy": false, "RestrictPublicBuckets": false},
+     "Encryption": null, "Versioning": null, "Logging": false},
+    {"Name": "company-secure-logs",
+     "PublicAccessBlock": {"BlockPublicAcls": true, "IgnorePublicAcls": true, "BlockPublicPolicy": true, "RestrictPublicBuckets": true},
+     "Encryption": "aws:kms", "Versioning": "Enabled", "Logging": true}
+  ]
+}
